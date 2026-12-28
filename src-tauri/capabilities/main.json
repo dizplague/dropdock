@@ -1,0 +1,22 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Everything the shelf window may do. Anything not listed is denied.",
+  "windows": ["main"],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-start-dragging",
+    "allow-initial-state",
+    "allow-refresh-shelf",
+    "allow-pick-files",
+    "allow-remove-items",
+    "allow-clear-shelf",
+    "allow-reveal-item",
+    "allow-start-drag",
+    "allow-thumbnail",
+    "allow-update-settings",
+    "allow-clear-thumbnails",
+    "allow-hide-shelf"
+  ]
+}
